@@ -18,7 +18,7 @@ If you prefer however the individual configurations are also available
 In addition:
 ### Class: Utils
 Provides the methods that I used in generating them if you would like to use them for generating your own TestSettings class for additional configurations
-* `public static string GetStringSettingOrDefault(string settingName, string defaultValue)`
+* `public static string GetSettingOrDefault(string settingName, string defaultValue)`
+* `public static T GetEnumSettingOrDefault<T>(string settingName, T defaultValue) where T : Enum`
 * `public static bool GetBoolSettingOrDefault(string settingName, bool defaultValue)`
-* `public static T GetEnumSettingOrDefault<T>(string settingName, T defaultValue)`
-* `public static T GetFromFileSystemIfPresent<T>(string filename, System.Environment.SpecialFolder fileLocation = Environment.SpecialFolder.MyDocuments)`
+* `public static T GetConfigFromFileSystemIfPresent<T>(string filename, System.Environment.SpecialFolder fileLocation = Environment.SpecialFolder.MyDocuments)`
